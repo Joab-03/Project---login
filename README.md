@@ -25,12 +25,9 @@ Entre, acesse a aba 'exemplos':
 
 A aplicação CSS utilizada também faz parte do framework
 
-Adicione ao seu código HTML o comando abaixo:
+Adicione ao seu código HTML o comando CDN, disponível na aba Home.
  
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
-
-
-  ### Autor 
+ ### Autor 
 
 [Joab Mamedio](https://github.com/Joab-03/Project---login)
